@@ -12,6 +12,15 @@ Server für die Kochbuch-App. Spricht nur HTTPS auf Port 8090.
 
 In der App oben rechts auf das Konto-Symbol, als Server `https://homeassistant.local:8090` (oder die IP von Home Assistant) eintragen und anmelden. Die App zeigt einmalig einen Fingerabdruck: Nur bestätigen, wenn er genau mit `fingerprint=…` im Protokoll übereinstimmt. Weitere Geräte vergleichen mit dem Fingerabdruck, den eine bereits gekoppelte App unter Konto zeigt.
 
+## Rezepterkennung mit Claude (optional)
+
+Für alte Handschrift liest Claude deutlich besser als die Erkennung auf dem Handy.
+Einen API-Schlüssel unter console.anthropic.com anlegen und in der Option
+`anthropic_api_key` eintragen, dann die Erweiterung neu starten.
+In der App erscheint beim Bearbeiten eines gescannten Rezepts der Knopf „Mit Claude“.
+Nur auf diesen Knopfdruck gehen die Fotos des Rezepts an die Claude-API;
+die Kosten liegen bei wenigen Cent pro Seite.
+
 ## Notfall
 
 Passwort vergessen oder Admin gesperrt: `admin_user`, neues `admin_password` und `reset_password: true` eintragen, neu starten, danach `reset_password` ausschalten und das Passwort leeren.

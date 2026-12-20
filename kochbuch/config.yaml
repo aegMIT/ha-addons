@@ -1,5 +1,5 @@
 name: Kochbuch
-version: "0.3.1"
+version: "0.4.0"
 slug: kochbuch
 description: Server für die Kochbuch-App (Rezepte, Benutzer, Gruppen), nur HTTPS
 arch:
@@ -18,7 +18,9 @@ options:
   admin_user: ""
   admin_password: ""
   reset_password: false
+  anthropic_api_key: ""
 schema:
   admin_user: str?
   admin_password: password?
   reset_password: bool
+  anthropic_api_key: password?
