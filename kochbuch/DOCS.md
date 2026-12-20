@@ -20,6 +20,9 @@ Einen API-Schlüssel unter console.anthropic.com anlegen und in der Option
 In der App erscheint beim Bearbeiten eines gescannten Rezepts der Knopf „Mit Claude“.
 Nur auf diesen Knopfdruck gehen die Fotos des Rezepts an die Claude-API;
 die Kosten liegen bei wenigen Cent pro Seite.
+Der Server zählt die Kosten mit und lehnt ab, sobald das Monatsbudget erreicht ist
+(voreingestellt 50 USD; in der App unter Konto → Verwaltung änderbar, 0 schaltet Claude ab).
+Zusätzlich kann im Workspace des Schlüssels in der Claude Console ein Ausgabenlimit gesetzt werden.
 
 ## Notfall
 
