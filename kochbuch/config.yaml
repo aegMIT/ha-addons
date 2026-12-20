@@ -1,5 +1,5 @@
 name: Kochbuch
-version: "0.6.0"
+version: "0.7.0"
 slug: kochbuch
 description: Server für die Kochbuch-App (Rezepte, Benutzer, Gruppen), nur HTTPS
 arch:
