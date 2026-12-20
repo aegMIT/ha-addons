@@ -32,4 +32,9 @@ Passwort vergessen oder Admin gesperrt: `admin_user`, neues `admin_password` und
 
 Datenbank, Bilder und der TLS-Schlüssel liegen im Datenordner der Erweiterung und sind in den Home-Assistant-Backups enthalten. Während eines Backups hält die Erweiterung kurz an. Entsteht ein neues Zertifikat (z. B. nach dem Löschen der Daten), warnt die App beim nächsten Kontakt; dann neu koppeln.
 
-Port 8090 nie im Router freigeben.
+## Zugriff von unterwegs
+
+Möglich über eine Portweiterleitung im Router (TCP 8090 auf die Adresse von Home Assistant) und einen
+DynDNS-Namen. Der Server bremst Passwort-Raten (wachsende Sperre nach 5 Fehlversuchen) und begrenzt
+gleichzeitige Anmeldungen und Erkennungen. Für jedes Konto ein eigenes, langes Passwort verwenden.
+In der App dieselbe Adresse wie unterwegs eintragen; die Kopplung bleibt gültig, weil sie am Zertifikat hängt.
